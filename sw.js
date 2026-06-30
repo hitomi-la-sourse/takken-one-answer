@@ -1,8 +1,10 @@
-const CACHE_NAME = "takken-one-answer-cache-v4";
+const CACHE_NAME = "takken-one-answer-cache-v8-encrypted";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./styles.css",
+  "./questions-data.encrypted.js",
+  "./unlock-loader.js",
   "./app.js",
   "./manifest.json",
   "./assets/icon-192.png",

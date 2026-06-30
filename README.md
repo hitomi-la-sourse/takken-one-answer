@@ -4,8 +4,7 @@
 
 - `index.html` をブラウザで開くだけで動作します。
 - iPhoneではSafariの「ホーム画面に追加」からアプリのように起動できます。
-- 直近10年相当の公式過去問PDFへのリンクを掲載し、各試験セットの問1〜問50に対応した一問一答を収録しています。
-- アプリ内の問題文は、公式問題の原文転載ではなく、学習用に再構成した○×演習です。
+- TACの2026年度版PDF資料をもとにした一問一答を、暗号化データとして読み込みます。
 - 回答履歴、正答率、復習マークはブラウザの `localStorage` に保存されます。
 
 ## iPhoneで使う方法
@@ -20,7 +19,12 @@
 
 ## データについて
 
-RETIO公式サイトでは過去の試験問題と正解番号表が公開されていますが、サイト内容の無断転載・改変は制限されています。そのため、このアプリには原文の丸写しではなく、各公式問番号に対応する頻出論点を一問一答用に再構成した問題を入れています。令和2年度・令和3年度は10月試験と12月試験を別セットとして扱っています。
+問題データは、ユーザーが指定したTACの2026年度版PDF資料から作成しています。公開リポジトリには平文の問題データを置かず、ブラウザ上で合言葉を入力して復号する構成にしています。PDF本文や問題データの利用は、配布元の利用条件・著作権表示に従ってください。
 
-公式の問題・正解番号表:
-https://www.retio.or.jp/exam/past_ques_ans/other/
+対象資料:
+
+- https://bookstore.tac-school.co.jp/statics/dl_service/261011932/pdf/2026_minpounado.pdf
+- https://bookstore.tac-school.co.jp/statics/dl_service/261011932/pdf/2026_takkengyouhou.pdf
+- https://bookstore.tac-school.co.jp/statics/dl_service/261011932/pdf/2026_houreijounoseigen.pdf
+- https://bookstore.tac-school.co.jp/statics/dl_service/261011932/pdf/2026_sonota.pdf
+- https://bookstore.tac-school.co.jp/statics/dl_service/261011932/pdf/2026_hojuuronten.pdf

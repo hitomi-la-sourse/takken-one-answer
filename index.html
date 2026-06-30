@@ -44,7 +44,7 @@
         <section class="workspace" aria-label="問題演習">
           <div class="controls">
             <label>
-              年度
+              資料
               <select id="examFilter"></select>
             </label>
             <label>
@@ -103,8 +103,8 @@
         <aside class="side" aria-label="補助情報">
           <section class="side-panel">
             <div class="side-title">
-              <h2>直近10年</h2>
-              <span>公式過去問</span>
+              <h2>資料PDF</h2>
+              <span>TAC 2026</span>
             </div>
             <div id="examList" class="exam-list"></div>
           </section>
@@ -120,10 +120,11 @@
       </main>
 
       <footer class="notice">
-        公式過去問の原文はRETIO公開PDFで確認できます。アプリ内の問題文は学習用に再構成した○×演習です。
+        問題データは送付されたTAC PDF資料をもとに作成しています。PDF本文の利用条件は配布元の表示に従ってください。
       </footer>
     </div>
 
-    <script src="./app.js"></script>
+    <script src="./questions-data.encrypted.js"></script>
+    <script src="./unlock-loader.js"></script>
   </body>
 </html>
